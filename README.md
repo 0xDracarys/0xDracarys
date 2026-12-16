@@ -111,7 +111,7 @@ class Dracarys:
 </div>
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=0xDracarys&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00e676&line=00e676&point=ffffff&area=true&area_color=00c853" alt="Contribution activity graph" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=0xDracarys&theme=tokyonight" alt="Profile details" />
 </div>
 
 <div align="center">
