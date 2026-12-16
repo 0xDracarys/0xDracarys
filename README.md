@@ -26,7 +26,7 @@ class Dracarys:
     focus      = ["Vulnerability Research", "Web App Security", "CVE Hunting", "Bug Bounty"]
     specialties = ["RBAC & Broken Access Control", "IDOR", "SQL Injection", "Auth Bypass", "Exploit Chaining"]
     method     = "White-box source audit → local lab reproduction → coordinated disclosure"
-    motto      = "CVEs don't come from single patterns. Chain the primitives."
+    motto      = "One of us never sleeps. The other never blinks. Your code doesn't stand a chance."
 ```
 
 - 🔭 &nbsp;Hunting **critical & high-severity** vulnerabilities in open-source web apps — CRM, CMS, ERP and beyond
