@@ -43,7 +43,7 @@ class Dracarys:
 
 | CVE | Product | Severity | Class |
 |:---|:---|:---:|:---|
-| [**CVE-2026-116492**](https://www.cve.org/CVERecord?id=CVE-2026-116492) | Frappe CRM | — | Published via VulnCheck coordinated disclosure |
+| [**CVE-2026-116492**](https://www.cve.org/CVERecord?id=CVE-2026-116492) | Frappe CRM | **HIGH** · CVSS 7.1 | Missing Authorization via phone-lookup API (CWE-862) |
 | [**CVE-2026-118755**](https://www.cve.org/CVERecord?id=CVE-2026-118755) | Volmarg Personal Management System | **HIGH** · CVSS 8.6 | Command Injection → Remote Code Execution (CWE-78) |
 | [**CVE-2026-136597**](https://www.cve.org/CVERecord?id=CVE-2026-136597) | SuiteCRM | **HIGH** · CVSS 8.1 | Missing Authorization — OAuth2 token revocation & security-group mass assignment (CWE-862) · co-finder |
 
