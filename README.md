@@ -7,7 +7,7 @@
 </a>
 
 <p>
-  <a href="https://dracarys.space/"><img src="https://img.shields.io/badge/Website-dracarys.space-00c853?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  
   <a href="https://x.com/ShubhamBhasker6"><img src="https://img.shields.io/badge/X-%40ShubhamBhasker6-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://github.com/0xDracarys?tab=followers"><img src="https://img.shields.io/github/followers/0xDracarys?label=Followers&style=for-the-badge&color=00c853&logo=github" alt="GitHub followers" /></a>
   <img src="https://komarev.com/ghpvc/?username=0xDracarys&label=Profile%20views&color=00c853&style=for-the-badge" alt="Profile views" />
@@ -127,7 +127,7 @@ class Dracarys:
 
 ### 🤝 Found a bug in your product? Want one found?
 
-**[dracarys.space](https://dracarys.space/)** · **[X / Twitter](https://x.com/ShubhamBhasker6)**
+**[X / Twitter](https://x.com/ShubhamBhasker6)**
 
 <sub><i>Responsible disclosure, always. Everything above is real, published, and verifiable — no filler.</i></sub>
 
