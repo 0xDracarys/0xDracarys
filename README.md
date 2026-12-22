@@ -47,6 +47,7 @@ class Dracarys:
 | [**CVE-2026-118755**](https://www.cve.org/CVERecord?id=CVE-2026-118755) | Volmarg Personal Management System | **HIGH** · CVSS 8.6 | Command Injection → Remote Code Execution (CWE-78) |
 | [**CVE-2026-136597**](https://www.cve.org/CVERecord?id=CVE-2026-136597) | SuiteCRM | **HIGH** · CVSS 8.1 | Missing Authorization — OAuth2 token revocation & security-group mass assignment (CWE-862) · co-finder |
 | [**CVE-2026-155223**](https://www.cve.org/CVERecord?id=CVE-2026-155223) | Krayin CRM | **MEDIUM** · CVSS 6.9 | Unauthenticated ownership injection via public web forms |
+| [**CVE-2026-156923**](https://www.cve.org/CVERecord?id=CVE-2026-156923) | Krayin CRM | **HIGH** · CVSS 7.1 | IDOR via Lead and Person Activity Timeline |
 
 </div>
 
