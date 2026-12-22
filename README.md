@@ -48,6 +48,7 @@ class Dracarys:
 | [**CVE-2026-136597**](https://www.cve.org/CVERecord?id=CVE-2026-136597) | SuiteCRM | **HIGH** · CVSS 8.1 | Missing Authorization — OAuth2 token revocation & security-group mass assignment (CWE-862) · co-finder |
 | [**CVE-2026-155223**](https://www.cve.org/CVERecord?id=CVE-2026-155223) | Krayin CRM | **MEDIUM** · CVSS 6.9 | Unauthenticated ownership injection via public web forms |
 | [**CVE-2026-156923**](https://www.cve.org/CVERecord?id=CVE-2026-156923) | Krayin CRM | **HIGH** · CVSS 7.1 | IDOR via Lead and Person Activity Timeline |
+| [**CVE-2026-157929**](https://www.cve.org/CVERecord?id=CVE-2026-157929) | Ever Gauzy | **MEDIUM** · CVSS 6.3 | Insufficient Session Expiration via Password Reset (CWE-613) |
 
 </div>
 
