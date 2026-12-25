@@ -8,7 +8,7 @@
 
 <p>
   
-  <a href="https://x.com/ShubhamBhasker6"><img src="https://img.shields.io/badge/X-%40ShubhamBhasker6-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://x.com/0xDracaryss"><img src="https://img.shields.io/badge/X-%400xDracaryss-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://github.com/0xDracarys?tab=followers"><img src="https://img.shields.io/github/followers/0xDracarys?label=Followers&style=for-the-badge&color=00c853&logo=github" alt="GitHub followers" /></a>
   <img src="https://komarev.com/ghpvc/?username=0xDracarys&label=Profile%20views&color=00c853&style=for-the-badge" alt="Profile views" />
 </p>
@@ -72,6 +72,7 @@ class Dracarys:
 
 - 🐧 **[Linux From Scratch — Automated Build](https://github.com/0xDracarys/lfs-automated-build)** · Generate a custom Linux system from source — kernel, toolchain, ISO — driven from a web UI with GitHub Actions builds. Live at [lfs-learning-platform.vercel.app](https://lfs-learning-platform.vercel.app)
 - 🔓 **[CVE-Writeups](https://github.com/0xDracarys/CVE-Writeups)** · Public breakdowns of my published CVEs: root cause, exploitation, fix
+- 🐉 **[Beerus — Local LLM Agent](https://github.com/0xDracarys/beerus-local-agent)** · Single-file local LLM agent UI + monitor + handoffs for Ollama — agent/chat modes, hunt skills, live task monitoring, no cloud, no API keys
 - 🛒 **[E-commerce builds](https://github.com/0xDracarys/ecommerce-project)** · TypeScript storefronts & admin systems shipped for real clients
 - 👜 **[PONIA RANKINĖ](https://poniarankine.lt)** · Live handbag shop built end-to-end — storefront, admin panel, orders and SEO, shipped for a real client
 - 🎓 **[Step by Step English](https://englishwithevelina.com)** · Live e-learning platform — courses, teacher dashboards and payments, built with Next.js
@@ -132,7 +133,7 @@ class Dracarys:
 
 ### 🤝 Found a bug in your product? Want one found?
 
-**[X / Twitter](https://x.com/ShubhamBhasker6)**
+**[X / Twitter](https://x.com/0xDracaryss)**
 
 <sub><i>Responsible disclosure, always. Everything above is real, published, and verifiable — no filler.</i></sub>
 
