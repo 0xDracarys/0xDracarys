@@ -50,6 +50,7 @@ class Dracarys:
 | [**CVE-2026-116492**](https://www.cve.org/CVERecord?id=CVE-2026-116492) | Frappe CRM | **HIGH** · CVSS 7.1 | Missing Authorization via phone-lookup API (CWE-862) |
 | [**CVE-2026-156923**](https://www.cve.org/CVERecord?id=CVE-2026-156923) | Krayin CRM | **HIGH** · CVSS 7.1 | IDOR via Lead and Person Activity Timeline |
 | [**CVE-2026-159204**](https://www.cve.org/CVERecord?id=CVE-2026-159204) | n8n | **HIGH** · CVSS 7.1 | Information Disclosure via LangChain Node Host Headers — Exposure of Sensitive Information (CWE-201) |
+| [**CVE-2026-162671**](https://www.cve.org/CVERecord?id=CVE-2026-162671) | Leantime | **HIGH** · CVSS 7.1 | Incorrect Authorization via getProjectIntegrationSettings — integration secrets disclosure (CWE-863) |
 | [**CVE-2026-155223**](https://www.cve.org/CVERecord?id=CVE-2026-155223) | Krayin CRM | **MEDIUM** · CVSS 6.9 | Unauthenticated ownership injection via public web forms |
 | [**CVE-2026-157929**](https://www.cve.org/CVERecord?id=CVE-2026-157929) | Ever Gauzy | **MEDIUM** · CVSS 6.3 | Insufficient Session Expiration via Password Reset (CWE-613) |
 
