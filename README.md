@@ -64,10 +64,10 @@ class Dracarys:
 
 <div align="center">
   <a href="https://github.com/0xDracarys/lfs-automated-build">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=0xDracarys&repo=lfs-automated-build&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00e676&icon_color=00e676" alt="LFS Automated Build" />
+    <img width="49%" src="assets/lfs.png" alt="LFS Automated Build" />
   </a>
   <a href="https://github.com/0xDracarys/CVE-Writeups">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=0xDracarys&repo=CVE-Writeups&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00e676&icon_color=00e676" alt="CVE Writeups" />
+    <img width="49%" src="assets/cve-writeups.png" alt="CVE Writeups" />
   </a>
 </div>
 
@@ -110,11 +110,6 @@ class Dracarys:
 ---
 
 ## 📊 GitHub Stats
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=0xDracarys&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00e676&icon_color=00e676&text_color=c9d1d9" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xDracarys&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00e676&text_color=c9d1d9" alt="Top languages" />
-</div>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=0xDracarys&theme=tokyonight&hide_border=true&background=0d1117&ring=00e676&fire=00e676&currStreakLabel=00e676" alt="Contribution streak" />
