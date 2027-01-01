@@ -72,7 +72,7 @@ class Dracarys:
 </div>
 
 - 🐧 **[Linux From Scratch — Automated Build](https://github.com/0xDracarys/lfs-automated-build)** · Generate a custom Linux system from source — kernel, toolchain, ISO — driven from a web UI with GitHub Actions builds. Live at [lfs-learning-platform.vercel.app](https://lfs-learning-platform.vercel.app)
-- 🔓 **[CVE-Writeups](https://github.com/0xDracarys/CVE-Writeups)** · Public breakdowns of my published CVEs: root cause, exploitation, fix
+- 🔓 **[CVE-Writeups](https://github.com/0xDracarys/CVE-Writeups)** · Public breakdowns of my published CVEs: root cause, exploitation, fix · [Blog](https://0xdracarys.github.io/CVE-Writeups/)
 - 🐉 **[Beerus — Local LLM Agent](https://github.com/0xDracarys/beerus-local-agent)** · Single-file local LLM agent UI + monitor + handoffs for Ollama — agent/chat modes, hunt skills, live task monitoring, no cloud, no API keys
 - 🛒 **[E-commerce builds](https://github.com/0xDracarys/ecommerce-project)** · TypeScript storefronts & admin systems shipped for real clients
 - 👜 **[PONIA RANKINĖ](https://poniarankine.lt)** · Live handbag shop built end-to-end — storefront, admin panel, orders and SEO, shipped for a real client
