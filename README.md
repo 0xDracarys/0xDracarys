@@ -62,14 +62,12 @@ class Dracarys:
 
 ## 🚀 Featured Builds
 
-<div align="center">
-  <a href="https://github.com/0xDracarys/lfs-automated-build">
-    <img width="49%" src="assets/lfs.png" alt="LFS Automated Build" />
-  </a>
-  <a href="https://github.com/0xDracarys/CVE-Writeups">
-    <img width="49%" src="assets/cve-writeups.png" alt="CVE Writeups" />
-  </a>
-</div>
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/0xDracarys/lfs-automated-build"><img width="100%" src="assets/lfs-card.jpg" alt="LFS Automated Build" /></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/0xDracarys/CVE-Writeups"><img width="100%" src="assets/cve-writeups-card.jpg" alt="CVE Writeups" /></a></td>
+  </tr>
+</table>
 
 - 🐧 **[Linux From Scratch — Automated Build](https://github.com/0xDracarys/lfs-automated-build)** · Generate a custom Linux system from source — kernel, toolchain, ISO — driven from a web UI with GitHub Actions builds. Live at [lfs-learning-platform.vercel.app](https://lfs-learning-platform.vercel.app)
 - 🔓 **[CVE-Writeups](https://github.com/0xDracarys/CVE-Writeups)** · Public breakdowns of my published CVEs: root cause, exploitation, fix · [Blog](https://0xdracarys.github.io/CVE-Writeups/)
